@@ -6,3 +6,7 @@
 
 [こちらのリンクから遊べます]
 (https://japanese328.github.io/assessment/assessment.html)
+
+## 診断結果
+
+[詳細はこちら](Results)
